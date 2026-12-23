@@ -1,0 +1,10 @@
+.pack__list { display: grid; gap: 72px; margin: 56px 0; }
+.pack { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: clamp(24px, 5vw, 72px); }
+.pack img { width: 100%; height: 440px; object-fit: cover; }
+.pack__list > :nth-child(even) .pack img { order: 2; }
+.pack__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin: 24px 0 !important; padding: 16px 0; border-block: 1px solid rgba(198,166,107,.4); }
+.pack__meta strong { color: #c6a66b; }
+@media (max-width: 800px) {
+  .pack { grid-template-columns: 1fr; }
+  .pack img { height: 280px; order: 0 !important; }
+}

@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@500&display=swap");
+.nav { position: fixed; inset: 0 0 auto; z-index: 100; font: 0.95rem "Inter", sans-serif; transition: background .4s; }
+.nav--solid { background: #101820; }
+.nav *{ box-sizing: border-box; }
+.nav ul { margin: 0; padding: 0; list-style: none; }
+.nav__bar { max-width: 1240px; height: 76px; margin: auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.nav__logo { font: 500 1.7rem "Playfair Display", serif; color: #f2efe8; text-decoration: none; }
+.nav__logo span { color: #c6a66b; }
+.nav__links { display: flex; gap: 30px; margin-left: auto !important; }
+.nav a:not(.nav__logo) { color: #f2efe8; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; }
+.nav a:not(.nav__logo):hover, .nav a[aria-current] { border-color: #c6a66b; }
+.nav__signin { padding: 9px 22px; background: none; border: 1px solid #c6a66b; color: #c6a66b; font: inherit; cursor: pointer; }
+.nav__toggle, .nav__mobile { display: none; }
+@media (max-width: 960px) {
+  .nav__links, .nav__bar > .nav__signin { display: none; }
+  .nav__toggle { display: block; background: none; border: 0; color: #f2efe8; padding: 10px; cursor: pointer; }
+  .nav__mobile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; height: calc(100dvh - 76px); overflow-y: auto; background: #101820; }
+  .nav__mobile ul { display: grid; gap: 18px; text-align: center; font: 1.6rem "Playfair Display", serif; }
+}

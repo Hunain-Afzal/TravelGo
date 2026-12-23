@@ -1,0 +1,13 @@
+.home { width: 100%; overflow-x: clip; background: #101820; color: #a8b0b5; font: 1rem/1.7 "Inter", sans-serif; text-align: left; }
+.home *, .home *::before, .home *::after { box-sizing: border-box; }
+.home h1, .home h2, .home h3 { margin: 0 0 14px; color: #f2efe8; font-family: "Playfair Display", serif; font-weight: 500; line-height: 1.15; }
+.home h2 { max-width: 700px; font-size: clamp(2rem, 4.5vw, 3.4rem); }
+.home h3 { font-size: 1.6rem; }
+.home p { margin: 0; }
+.section { padding: clamp(64px, 9vw, 128px) max(20px, calc((100% - 1200px) / 2)); }
+.section--teal { background: #1d3435; }
+.btn { display: inline-block; padding: 13px 28px; border: 1px solid #c6a66b; color: #f2efe8; font-weight: 600; text-decoration: none; transition: background .3s, color .3s; }
+.btn:hover, .btn--gold { background: #c6a66b; color: #101820; }
+.btn--gold:hover { background: #f2efe8; color: #101820; }
+.home a:focus-visible { outline: 2px solid #f2efe8; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .home * { animation: none !important; transition: none !important; } }

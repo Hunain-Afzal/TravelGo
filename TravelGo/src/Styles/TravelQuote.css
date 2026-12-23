@@ -1,0 +1,2 @@
+.quote { padding: clamp(90px, 16vw, 200px) 20px; text-align: center; }
+.quote blockquote { max-width: 940px; margin: auto; color: #f2efe8; font: 500 clamp(1.7rem, 4vw, 3.1rem)/1.45 "Playfair Display", serif; }

@@ -1,0 +1,5 @@
+.why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 48px; }
+.why__item { padding-top: 28px; border-top: 1px solid #c6a66b; }
+.why__item svg { color: #c6a66b; margin-bottom: 20px; }
+@media (max-width: 960px) { .why { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .why { grid-template-columns: 1fr; } }
