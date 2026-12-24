@@ -1,0 +1,124 @@
+
+.booking-container {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.booking-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.booking-header h1 {
+  font-size: 38px;
+  color: #102a43;
+  margin-bottom: 10px;
+}
+
+.booking-header p {
+  color: #627d98;
+  font-size: 16px;
+}
+
+.booking-form {
+  max-width: 550px;
+  margin: auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form label {
+  font-weight: 600;
+  color: #243b53;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: #1687e8;
+  box-shadow: 0 0 0 3px rgba(22, 135, 232, 0.1);
+}
+
+.booking-total {
+  margin-top: 25px;
+  padding: 20px;
+  background: #edf6ff;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.booking-total h3 {
+  color: #486581;
+  margin: 0 0 10px;
+}
+
+.booking-total h2 {
+  color: #0878d1;
+  margin: 0;
+  font-size: 28px;
+}
+
+.booking-btn {
+  margin-top: 25px;
+  padding: 15px;
+  background: #0878d1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-btn:hover {
+  background: #065da5;
+  transform: translateY(-2px);
+}
+
+.booking-success {
+  margin-top: 20px;
+  padding: 18px;
+  background: #e6f8ed;
+  border: 1px solid #9de0b4;
+  border-radius: 10px;
+  color: #176b38;
+  text-align: center;
+}
+
+.booking-success h3 {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .booking-container {
+    padding: 35px 15px;
+  }
+
+  .booking-header h1 {
+    font-size: 29px;
+  }
+
+  .booking-form {
+    padding: 22px;
+  }
+}
