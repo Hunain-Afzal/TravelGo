@@ -7,6 +7,7 @@ import DestinationPreview from "../Components/DestinationPreview";
 import PackagePreview from "../Components/PackagePreview";
 import WhyChooseUs from "../Components/WhyChooseUs";
 import HomeCTA from "../Components/HomeCTA";
+import { destinations, packages } from "../data/travelData";
 import "../Styles/Home.css";
 
 function Home() {
@@ -18,8 +19,8 @@ function Home() {
         <main>
           <Hero />
           <TravelQuote />
-          <DestinationPreview />
-          <PackagePreview />
+          <DestinationPreview destinations={destinations} />
+          <PackagePreview packages={packages} />
           <WhyChooseUs />
           <HomeCTA />
         </main>
