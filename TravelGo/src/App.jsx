@@ -4,6 +4,7 @@ import About from "./Pages/About";
 import Contact from "./Pages/Contact";
 import Footer from "./Components/Footer";
 import "./Styles/Responsive.css";
+import SignUp from "./Pages/SignUp";
 
 function normalizePath(pathname) {
   if (pathname.length > 1 && pathname.endsWith("/")) {
@@ -30,6 +31,8 @@ function App() {
     page = <About />;
   } else if (currentPath === "/contact") {
     page = <Contact />;
+  } else if (currentPath === "/signup") {
+    page = <SignUp />;
   }
 
   return (
